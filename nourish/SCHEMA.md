@@ -24,3 +24,7 @@ Targets must contain exactly these five rows in this order; enter your own numer
 | Protein | | g |
 
 Custom Foods column H: blank for weight-based foods, portion for whole-meal nutrition. Diary column L stores the registration timestamp. Leave all personal data tabs empty initially. Daily Totals, Settings and recipe tabs are not required by the current runtime.
+
+## Optional setup helper
+
+Copy `Setup.gs` into your Apps Script project, configure the `SPREADSHEET_ID` Script property, and run `setupNourish` manually from the Apps Script editor. It creates missing tabs and headers and seeds empty targets without overwriting existing rows. It does not import the reference CSV. Run this only against your intended private spreadsheet.
