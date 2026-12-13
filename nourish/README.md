@@ -11,8 +11,8 @@ Version 0.3.1 (sanitized repository edition). A single-user, mobile-friendly nut
 - High-contrast dark interface with text-based goal statuses.
 
 ## Installation
-1. Create a private Google spreadsheet. Create the tabs and headers specified in [SCHEMA.md](SCHEMA.md). Use Europe/Berlin time zone and German locale (File > Settings).
-2. Import the reference CSV into Official Foods. Use the specified separator and decimal format, and confirm nutrient cells are numeric. Alternatively obtain the original BLS 4.0 files from https://blsdb.de/download and prepare the seven columns in the documented order.
+1. Create a private Google spreadsheet. Create the tabs and headers specified in [SCHEMA.md](SCHEMA.md), or run the optional setup helper described there. Use Europe/Berlin time zone and German locale (File > Settings).
+2. Import [data/BLS_Food_Database.csv](data/BLS_Food_Database.csv) into Official Foods. The CSV uses comma separators, quoted fields and decimal points. For reliable numeric import, temporarily set the spreadsheet locale to United States, import the CSV with comma separator, verify columns C:G are numeric, then restore German locale. Alternatively obtain the original BLS 4.0 files from https://blsdb.de/download and prepare the seven columns in the documented order.
 3. Populate Targets with your own targets in the documented order; leave untracked targets blank.
 4. Open Extensions > Apps Script. Copy Code.gs and Index.html into the corresponding files. In Project Settings enable showing appsscript.json and copy the manifest.
 5. In Project Settings > Script properties, add SPREADSHEET_ID with your own spreadsheet ID (the text between /d/ and /edit in its URL). Never commit it.
