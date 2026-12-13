@@ -1,4 +1,4 @@
-# Nourish
+# Food Tracker
 
 Version 0.3.1 (public-release candidate). A single-user, mobile-friendly nutrition diary using Google Apps Script and Google Sheets. No external API or AI service is required. Google service quotas apply.
 
@@ -12,7 +12,7 @@ Version 0.3.1 (public-release candidate). A single-user, mobile-friendly nutriti
 
 ## Installation
 1. Create a new private Google spreadsheet (not a copy of somebody's personal diary). Open Extensions > Apps Script, add Code.gs, Index.html and optionally Setup.gs. Enable showing appsscript.json in Project Settings and copy the manifest. Set SPREADSHEET_ID in Script properties to the ID of your new spreadsheet.
-2. Create the tabs and headers specified in [SCHEMA.md](SCHEMA.md), or run setupNourish manually from the Apps Script editor if you added Setup.gs. Use Europe/Berlin time zone and German locale (File > Settings).
+2. Create the tabs and headers specified in [SCHEMA.md](SCHEMA.md), or run setupFoodTracker manually from the Apps Script editor if you added Setup.gs. Use Europe/Berlin time zone and German locale (File > Settings).
 3. Import [data/BLS_Food_Database.csv](data/BLS_Food_Database.csv) into Official Foods. The CSV uses comma separators, quoted fields and decimal points. For reliable numeric import, temporarily set the spreadsheet locale to United States, import the CSV with comma separator, verify columns C:G are numeric, then restore German locale. Alternatively obtain the original BLS 4.0 files from https://blsdb.de/download and prepare the seven columns in the documented order.
 4. Populate Targets with your own targets in the documented order; leave untracked targets blank.
 5. Deploy > New deployment > Web app. Execute as Me; Who has access: Only myself. Authorize the requested Google Sheets permission.
@@ -27,8 +27,8 @@ All personal data is stored in the user's Google spreadsheet. The app sends its 
 Single-user only; requires internet and a Google account. No offline mode, editable diary entries, recipe editor, or weekly/monthly dashboard in this version. Nutrition values are estimates, not medical advice. The repository configuration change requires a fresh deployment test.
 
 ## Data attribution
-Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0 — Deutsche Nährstoffdatenbank. https://blsdb.de/download. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Nourish uses an adapted subset: English names, food identifiers and five nutrient columns per 100 g; original missing values remain blank. No endorsement implied.
+Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0 — Deutsche Nährstoffdatenbank. https://blsdb.de/download. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Food Tracker uses an adapted subset: English names, food identifiers and five nutrient columns per 100 g; original missing values remain blank. No endorsement implied.
 
 ## Licensing and security
 
-Application code and documentation are licensed under [MIT](../LICENSE). The BLS dataset is separately licensed under CC BY 4.0. Read [SECURITY.md](../SECURITY.md) for private deployment requirements. Do not share a personal Google Sheet to make Nourish available to others.
+Application code and documentation are licensed under [MIT](../LICENSE). The BLS dataset is separately licensed under CC BY 4.0. Read [SECURITY.md](../SECURITY.md) for private deployment requirements. Do not share a personal Google Sheet to make Food Tracker available to others.

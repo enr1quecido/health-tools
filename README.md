@@ -2,9 +2,9 @@
 
 A collection of privacy-first health and nutrition tools designed for simplicity, accessibility, and personal data ownership.
 
-## Nourish
+## Food Tracker
 
-Nourish is a free, self-hosted personal nutrition diary using Google Apps Script and Google Sheets. It is designed for one user per installation, with no external AI or nutrition API.
+Food Tracker is a free, self-hosted personal nutrition diary using Google Apps Script and Google Sheets. It is designed for one user per installation, with no external AI or nutrition API.
 
 - Search 7,140 foods from the German BLS 4.0 reference database.
 - Log weighed foods and entire-portion custom meals.
@@ -12,7 +12,7 @@ Nourish is a free, self-hosted personal nutrition diary using Google Apps Script
 - Review daily totals and compare them with your own goals.
 - Use a mobile-friendly interface with explicit saving feedback and accessible status labels.
 
-**[Installation and user guide](nourish/README.md)** · [Spreadsheet schema](nourish/SCHEMA.md) · [Changelog](nourish/CHANGELOG.md)
+**[Installation and user guide](food-tracker/README.md)** · [Spreadsheet schema](food-tracker/SCHEMA.md) · [Changelog](food-tracker/CHANGELOG.md)
 
 ## Privacy and ownership
 
@@ -22,12 +22,12 @@ Read the [security and privacy guidance](SECURITY.md) before deploying.
 
 ## Status
 
-Early development (v0.3.1). The repository edition requires a fresh end-to-end installation test. Google account, internet access and Google service quotas apply. Nourish is not a medical device and does not provide medical advice.
+Early development (v0.3.1). The repository edition requires a fresh end-to-end installation test. Google account, internet access and Google service quotas apply. Food Tracker is not a medical device and does not provide medical advice.
 
 ## Licensing
 
 - Original application code and documentation: [MIT](LICENSE).
-- Adapted BLS food reference dataset: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with attribution to Max Rubner-Institut. See [data attribution](nourish/data/README.md). The MIT license does not replace the data license.
+- Adapted BLS food reference dataset: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with attribution to Max Rubner-Institut. See [data attribution](food-tracker/data/README.md). The MIT license does not replace the data license.
 
 ## Contributing
 

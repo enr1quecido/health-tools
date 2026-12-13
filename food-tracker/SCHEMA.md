@@ -27,4 +27,4 @@ Custom Foods column H: blank for weight-based foods, portion for whole-meal nutr
 
 ## Optional setup helper
 
-Copy `Setup.gs` into your Apps Script project, configure the `SPREADSHEET_ID` Script property, and run `setupNourish` manually from the Apps Script editor. It creates missing tabs and headers and seeds empty targets without overwriting existing rows. It does not import the reference CSV. Run this only against your intended private spreadsheet.
+Copy `Setup.gs` into your Apps Script project, configure the `SPREADSHEET_ID` Script property, and run `setupFoodTracker` manually from the Apps Script editor. It creates missing tabs and headers and seeds empty targets without overwriting existing rows. It does not import the reference CSV. Run this only against your intended private spreadsheet.

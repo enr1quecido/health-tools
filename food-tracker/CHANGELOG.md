@@ -1,5 +1,8 @@
 # Changelog
 
+## Project rename
+- Renamed Nourish to Food Tracker; no functional changes.
+
 ## 0.3.1 — repository edition
 - Custom Save & Log shows immediate Saving feedback and success confirmation.
 - Disable saving controls while requests are in flight.

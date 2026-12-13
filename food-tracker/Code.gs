@@ -1,7 +1,7 @@
-// Nourish v0.3.1 — repository edition.
+// Food Tracker v0.3.1 — repository edition.
 // Set SPREADSHEET_ID in Project Settings > Script properties before deployment.
 const TZ = 'Europe/Berlin';
-function doGet(){return HtmlService.createHtmlOutputFromFile('Index').setTitle('Nourish').addMetaTag('viewport','width=device-width, initial-scale=1');}
+function doGet(){return HtmlService.createHtmlOutputFromFile('Index').setTitle('Food Tracker').addMetaTag('viewport','width=device-width, initial-scale=1');}
 function sheet_(name){const id=PropertiesService.getScriptProperties().getProperty('SPREADSHEET_ID');if(!id)throw Error('Configure SPREADSHEET_ID in Script properties');const s=SpreadsheetApp.openById(id).getSheetByName(name);if(!s)throw Error('Missing sheet: '+name);return s;}
 function rows_(name,n){const s=sheet_(name);return s.getLastRow()<2?[]:s.getRange(2,1,s.getLastRow()-1,n).getValues();}
 function date_(v){return v instanceof Date?Utilities.formatDate(v,TZ,'yyyy-MM-dd'):String(v).slice(0,10);}

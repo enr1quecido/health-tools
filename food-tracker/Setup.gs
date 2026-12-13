@@ -1,7 +1,7 @@
 // Optional blank spreadsheet template generator.
 // Run manually from the Apps Script editor after configuring SPREADSHEET_ID.
 // Existing populated rows are never overwritten.
-function setupNourish(){
+function setupFoodTracker(){
   const id=PropertiesService.getScriptProperties().getProperty('SPREADSHEET_ID');
   if(!id)throw Error('Configure SPREADSHEET_ID first');
   const db=SpreadsheetApp.openById(id);
