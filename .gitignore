@@ -1,0 +1,10 @@
+# Local deployment configuration and private data
+.clasp.json
+.env
+.env.*
+*.local
+private/
+backups/
+exports/
+*.xlsx
+*.zip
